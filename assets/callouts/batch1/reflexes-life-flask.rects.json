@@ -1,0 +1,85 @@
+{
+ "image": {
+  "file": "raw-reflexes-life-flask.webp",
+  "width": 890,
+  "height": 530
+ },
+ "frame": "reflexes-life-flask",
+ "purpose": "rhoamate/reflexes.md, ru/rhoamate/reflexes.md: life flask rule (Health less than 70%) in the Reflexes slot editor",
+ "mapping": {
+  "source": "site/ui/reflexes.png (2026-12-10 live-character capture, 2560x1600, app v0.2.451)",
+  "scale": 0.5,
+  "cropInScaled": {
+   "x": 215,
+   "y": 140,
+   "width": 890,
+   "height": 530
+  },
+  "note": "Prototype: re-shoot with the Marketing capture suite (@portfolio90 reflexes-life-flask) and re-measure the rects from CDP bounds."
+ },
+ "rects": {
+  "flaskSlot": {
+   "ru": "Слот флакона",
+   "en": "Flask slot",
+   "x": 121,
+   "y": 10,
+   "width": 42,
+   "height": 93,
+   "source": "measured on the raw crop"
+  },
+  "ruleToggle": {
+   "ru": "Правило включено",
+   "en": "Rule on",
+   "x": 31,
+   "y": 136,
+   "width": 35,
+   "height": 24,
+   "source": "measured on the raw crop"
+  },
+  "presets": {
+   "ru": "Пресеты",
+   "en": "Presets",
+   "x": 643,
+   "y": 136,
+   "width": 105,
+   "height": 25,
+   "source": "measured on the raw crop"
+  },
+  "healthCondition": {
+   "ru": "Здоровье меньше 70%",
+   "en": "Health below 70%",
+   "x": 31,
+   "y": 192,
+   "width": 399,
+   "height": 26,
+   "source": "measured on the raw crop"
+  },
+  "liveValue": {
+   "ru": "Сейчас",
+   "en": "Live value",
+   "x": 811,
+   "y": 197,
+   "width": 46,
+   "height": 17,
+   "source": "measured on the raw crop"
+  },
+  "reaction": {
+   "ru": "Реакция",
+   "en": "Reaction",
+   "x": 31,
+   "y": 443,
+   "width": 298,
+   "height": 28,
+   "source": "measured on the raw crop"
+  },
+  "cooldown": {
+   "ru": "Задержка",
+   "en": "Cooldown",
+   "x": 31,
+   "y": 485,
+   "width": 422,
+   "height": 28,
+   "source": "measured on the raw crop"
+  }
+ }
+}

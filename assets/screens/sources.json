@@ -1,0 +1,17 @@
+{
+  "note": "Prototype screenshots for the first RhoaBot.Wiki pages (2026-12-10). Replace each with the matching RhoaBot Marketing / UI Portfolio capture when the suite produces it. Crop is [x, y, width, height] in the scaled source pixels; WebP quality 88 (game still 78).",
+  "screens": {
+    "home-attach.webp": {"source": "UI Portfolio nightly 34202, portfolio73 0005-home-cards-and-unattached-process.png (1440x900, DPR 1)", "scale": 1, "crop": [488, 185, 500, 390], "replaceWith": "@portfolio73 home-cards-and-unattached-process"},
+    "card-constructor.webp": {"source": "UI Portfolio nightly 34202, portfolio61 0001-card-constructor.png", "scale": 1, "crop": [60, 40, 1125, 480], "replaceWith": "@portfolio61 card-constructor"},
+    "login.webp": {"source": "UI Portfolio nightly 34202, portfolio49 0001-login-account-empty.png", "scale": 1, "crop": [528, 274, 430, 376], "replaceWith": "@portfolio49 login-account-empty"},
+    "reflexes-attack-skill.webp": {"source": "site/ui/reflexes-skill.png (live character, 2560x1600, app v0.2.451)", "scale": 0.5, "crop": [215, 140, 890, 600], "replaceWith": "@portfolio90 reflexes-attack-skill"},
+    "reflexes-area-type.webp": {"source": "UI Portfolio nightly 34202, portfolio71 0009-reflexes-live-profile-area.png", "scale": 1, "crop": [52, 190, 620, 115], "replaceWith": "@portfolio71 reflexes-live-profile-area"},
+    "follow-settings.webp": {"source": "site/ui/follow.png (live character, 2560x1600)", "scale": 0.5, "crop": [215, 130, 560, 145], "replaceWith": "Marketing capture of the Follow page"},
+    "farm-zones.webp": {"source": "site/ui/farm.png (live character, 2560x1600)", "scale": 0.5, "crop": [215, 130, 560, 640], "replaceWith": "@portfolio92 farm-zones"},
+    "farm-maps-profile.webp": {"source": "site/ui/farm-maps.png (live character, 2560x2200)", "scale": 0.5, "crop": [215, 520, 885, 175], "replaceWith": "@portfolio93 farm-maps"},
+    "farm-maps-not-available.webp": {"source": "site/ui/farm-maps-atlas.png (live character, 2560x2200)", "scale": 0.5, "crop": [215, 370, 885, 420], "replaceWith": "Marketing capture of the map profile Tablets and Atlas nodes sections"},
+    "farm-maps-completion.webp": {"source": "site/ui/farm-maps-atlas.png (live character, 2560x2200)", "scale": 0.5, "crop": [215, 808, 885, 232], "replaceWith": "Marketing capture of the map profile Map completion section"},
+    "pickit-rules.webp": {"source": "site/ui/pickit.png (live character, 2560x1600)", "scale": 0.5, "crop": [215, 90, 885, 640], "replaceWith": "@portfolio94 pickit-rules"},
+    "game-jungle-fight.webp": {"source": "site/shots/jungle-fight-clean.png (recorded session still, 1920x1080)", "scale": 0.6667, "crop": null, "replaceWith": "frame from a recorded session"}
+  }
+}

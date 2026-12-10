@@ -1,0 +1,90 @@
+{
+ "src": "raw-reflexes-life-flask.webp",
+ "imageWidth": 890,
+ "imageHeight": 530,
+ "padding": {
+  "left": 0,
+  "top": 0,
+  "right": 0,
+  "bottom": 0
+ },
+ "radius": 0,
+ "color": "#f5a623",
+ "labelColor": "#1c1c1c",
+ "dim": 0,
+ "inflate": 4,
+ "stroke": 2,
+ "mark": "corners",
+ "highlights": [
+  {
+   "x": 121,
+   "y": 10,
+   "width": 42,
+   "height": 93,
+   "side": "below",
+   "align": "start",
+   "label": "Flask slot"
+  },
+  {
+   "x": 31,
+   "y": 136,
+   "width": 35,
+   "height": 24,
+   "side": "below",
+   "align": "start",
+   "pad": [
+    4,
+    4,
+    2,
+    4
+   ],
+   "label": "Rule on"
+  },
+  {
+   "x": 643,
+   "y": 136,
+   "width": 105,
+   "height": 25,
+   "side": "left",
+   "label": "Presets"
+  },
+  {
+   "x": 31,
+   "y": 192,
+   "width": 399,
+   "height": 26,
+   "side": "right",
+   "pad": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "label": "Health below 70%"
+  },
+  {
+   "x": 811,
+   "y": 197,
+   "width": 46,
+   "height": 17,
+   "side": "below",
+   "label": "Live value"
+  },
+  {
+   "x": 31,
+   "y": 443,
+   "width": 298,
+   "height": 28,
+   "side": "right",
+   "label": "Reaction"
+  },
+  {
+   "x": 31,
+   "y": 485,
+   "width": 422,
+   "height": 28,
+   "side": "right",
+   "label": "Cooldown"
+  }
+ ]
+}

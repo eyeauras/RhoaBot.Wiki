@@ -5,7 +5,11 @@
 // Put the frame's raw-*.png into public/, then:
 //   npx remotion still AnnotatedStill out/<frame>.png --props=<frame>.props.json --image-format=png
 // Highlight rects come from <frame>.rects.json (CDP getBoundingClientRect, DPR 1, see its "mapping").
+// Prototype frames may carry rects measured on the raw crop instead; their mapping.note says so and names the capture to re-shoot.
 // Batch1 changes vs pilot: label sides 'left'/'below', optional `align` for above/below plates, optional `gap` (connector length).
+// RhoaBot.Wiki: optional `mark: 'corners'` draws short rounded corner marks instead of a full box (the look of the accepted
+// EyeAuras.Wiki batch1 images); use it with `dim: 0` and zero `padding` for a plain crop. Default stays 'box'.
+// Render RU and EN from the same geometry: <frame>.props.json holds the RU labels, <frame>.en.props.json the EN ones.
 import React from 'react';
 import {AbsoluteFill, Img, type CalculateMetadataFunction} from 'remotion';
 import {loadFont} from '@remotion/google-fonts/Inter';
@@ -31,6 +35,7 @@ export type AnnotatedStillProps = {
   dim: number; // 0..1 darkening outside highlights
   inflate: number; // px added around each rect before stroking
   stroke: number;
+  mark?: 'box' | 'corners'; // default 'box'
   highlights: Highlight[];
 };
 
@@ -40,6 +45,23 @@ export const annotatedStillMetadata: CalculateMetadataFunction<AnnotatedStillPro
   durationInFrames: 1,
   fps: 30,
 });
+
+/** Four short rounded corner marks around a box: each is an L with arm length up to 12px. */
+const corners = (b: {bx: number; by: number; bw: number; bh: number}, s: number, color: string) => {
+  const arm = Math.max(6, Math.min(12, b.bw / 3, b.bh / 3));
+  const r = Math.min(6, arm - 1);
+  const edge = `${s}px solid ${color}`;
+  const glow = 'drop-shadow(0 0 2px rgba(0,0,0,.55))';
+  const at = (left: number, top: number, sides: React.CSSProperties) => (
+    <div style={{position: 'absolute', left, top, width: arm, height: arm, boxSizing: 'border-box', filter: glow, ...sides}} />
+  );
+  return <>
+    {at(b.bx, b.by, {borderTop: edge, borderLeft: edge, borderTopLeftRadius: r})}
+    {at(b.bx + b.bw - arm, b.by, {borderTop: edge, borderRight: edge, borderTopRightRadius: r})}
+    {at(b.bx, b.by + b.bh - arm, {borderBottom: edge, borderLeft: edge, borderBottomLeftRadius: r})}
+    {at(b.bx + b.bw - arm, b.by + b.bh - arm, {borderBottom: edge, borderRight: edge, borderBottomRightRadius: r})}
+  </>;
+};
 
 /** Static screenshot annotation: real window capture, rounded mask, inner stroke, soft shadow, outlined rects. No animation. */
 export const AnnotatedStill: React.FC<AnnotatedStillProps> = (p) => {
@@ -89,8 +111,10 @@ export const AnnotatedStill: React.FC<AnnotatedStillProps> = (p) => {
         )}
         {boxes.map((b, i) => (
           <React.Fragment key={i}>
-            <div style={{position: 'absolute', left: b.bx, top: b.by, width: b.bw, height: b.bh, boxSizing: 'border-box',
-              border: `${s}px solid ${p.color}`, borderRadius: 6, boxShadow: `0 0 0 3px ${p.color}2e`}} />
+            {p.mark === 'corners' ? corners(b, s, p.color) : (
+              <div style={{position: 'absolute', left: b.bx, top: b.by, width: b.bw, height: b.bh, boxSizing: 'border-box',
+                border: `${s}px solid ${p.color}`, borderRadius: 6, boxShadow: `0 0 0 3px ${p.color}2e`}} />
+            )}
             {plate(b)}
           </React.Fragment>
         ))}
