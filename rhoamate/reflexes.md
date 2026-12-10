@@ -20,7 +20,7 @@ First start Path of Exile 2, enter the game with your character and attach the g
 
 1. On the character page, click **Reflexes**.
 2. At the top, click the first flask slot — **HP**. Its rule opens below.
-3. Click **Load preset…** and choose **Life flask**. The preset turns on the condition **Health** → **Less than** → **70 %**.
+3. Tick **Health**, choose **Less than** and enter **70 %**.
 4. Make sure the rule switch to the left of the slot name is on.
 5. Go back to the character page and turn **Automation** on — with the switch or the **Insert** key.
 
@@ -28,12 +28,12 @@ First start Path of Exile 2, enter the game with your character and attach the g
 
 The current value is shown to the right of the condition. While health is above the threshold, an empty circle is shown next to it. As soon as health drops below 70%, the condition passes and RhoaMate presses the flask key.
 
-A mana flask works the same way: slot **MP**, preset **Mana flask**.
+A mana flask works the same way: slot **MP**, condition **Mana** → **Less than**.
 
 ## Attack the nearest monster
 
 1. In the slot bar on the right, click a skill slot, for example **Q**.
-2. Click **Load preset…** → **Main attack**, or set it up by hand: tick **Target** and choose **Nearest Monster**.
+2. Tick **Target** and choose **Nearest Monster**.
 3. In **Reaction**, choose **Hold** if the skill has to be held down, or **Tap** if a short press is enough.
 
 ![Lightning Spear skill slot: Target is Nearest Monster, Reaction is Hold](/assets/screens/reflexes-attack-skill.webp)
@@ -64,7 +64,7 @@ Where rules work is set with the gear button above the slots: **Settings** → *
 | Setting | What it does |
 | --- | --- |
 | Rule switch | Turns this slot's rule on or off. |
-| Load preset… | Loads a ready rule: **Empty slot**, **Life flask**, **Mana flask** for flasks, **Main attack** for skills. A preset replaces the slot's reaction, priority, conditions, cooldown and cooldown strategy. |
+| Load preset… | Ready-made rules. Still in development — set slots up by hand for now. |
 | Priority (**High**, **Medium**, **Low**) | Which slot wins when several are ready. **High** goes before **Medium** and **Low** within the skills or within the flasks. With equal priorities, slot order decides. |
 | Health | Your remaining health. For example **Less than** 70 %. |
 | Energy shield | Your remaining energy shield. |
