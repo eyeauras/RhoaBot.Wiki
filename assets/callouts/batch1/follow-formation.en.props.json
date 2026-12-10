@@ -1,0 +1,79 @@
+{
+ "src": "raw-follow-formation.webp",
+ "imageWidth": 885,
+ "imageHeight": 680,
+ "padding": {
+  "left": 0,
+  "top": 0,
+  "right": 0,
+  "bottom": 0
+ },
+ "radius": 0,
+ "color": "#f5a623",
+ "labelColor": "#1c1c1c",
+ "dim": 0,
+ "inflate": 4,
+ "stroke": 2,
+ "mark": "corners",
+ "highlights": [
+  {
+   "x": 246,
+   "y": 326,
+   "width": 175,
+   "height": 111,
+   "side": "below",
+   "align": "start",
+   "pad": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "label": "Bot's area"
+  },
+  {
+   "x": 211,
+   "y": 150,
+   "width": 464,
+   "height": 288,
+   "side": "right",
+   "label": "Loot leash"
+  },
+  {
+   "x": 775,
+   "y": 58,
+   "width": 94,
+   "height": 50,
+   "side": "left",
+   "label": "Distance to leader"
+  },
+  {
+   "x": 4,
+   "y": 609,
+   "width": 876,
+   "height": 22,
+   "side": "below",
+   "pad": [
+    3,
+    4,
+    2,
+    4
+   ],
+   "label": "Stop radius"
+  },
+  {
+   "x": 4,
+   "y": 654,
+   "width": 228,
+   "height": 20,
+   "side": "right",
+   "pad": [
+    2,
+    4,
+    2,
+    4
+   ],
+   "label": "Turn with the leader"
+  }
+ ]
+}

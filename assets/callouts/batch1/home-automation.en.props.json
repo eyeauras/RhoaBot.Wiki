@@ -1,0 +1,58 @@
+{
+ "src": "raw-home-automation.webp",
+ "imageWidth": 1180,
+ "imageHeight": 300,
+ "padding": {
+  "left": 0,
+  "top": 0,
+  "right": 0,
+  "bottom": 0
+ },
+ "radius": 0,
+ "color": "#f5a623",
+ "labelColor": "#1c1c1c",
+ "dim": 0,
+ "inflate": 4,
+ "stroke": 2,
+ "mark": "corners",
+ "highlights": [
+  {
+   "x": 28,
+   "y": 42,
+   "width": 262,
+   "height": 90,
+   "side": "right",
+   "label": "Character and area"
+  },
+  {
+   "x": 34,
+   "y": 165,
+   "width": 328,
+   "height": 36,
+   "side": "right",
+   "label": "Feature settings"
+  },
+  {
+   "x": 28,
+   "y": 260,
+   "width": 334,
+   "height": 31,
+   "side": "right",
+   "label": "Automation and its hotkey"
+  },
+  {
+   "x": 925,
+   "y": 260,
+   "width": 250,
+   "height": 31,
+   "side": "left",
+   "pad": [
+    4,
+    3,
+    4,
+    4
+   ],
+   "label": "Profile"
+  }
+ ]
+}

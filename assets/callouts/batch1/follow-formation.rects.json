@@ -1,0 +1,67 @@
+{
+ "image": {
+  "file": "raw-follow-formation.webp",
+  "width": 885,
+  "height": 680
+ },
+ "frame": "follow-formation",
+ "purpose": "follow/follow.md, ru/follow/follow.md: Follow formation editor (bot area, loot leash, stop radius, align with leader facing)",
+ "mapping": {
+  "source": "site/ui/follow-formation.png (2026-12-10 live-character capture, 2560x1600, app v0.2.451)",
+  "scale": 0.5,
+  "cropInScaled": {
+   "x": 215,
+   "y": 88,
+   "width": 885,
+   "height": 680
+  },
+  "note": "Prototype: re-shoot with the Marketing capture suite (@portfolio91 follow-formation) and re-measure the rects from CDP bounds."
+ },
+ "rects": {
+  "targetArea": {
+   "ru": "Где держится бот",
+   "en": "Bot's area",
+   "x": 246,
+   "y": 326,
+   "width": 175,
+   "height": 111,
+   "source": "measured on the raw crop"
+  },
+  "lootLeash": {
+   "ru": "Поводок для лута",
+   "en": "Loot leash",
+   "x": 211,
+   "y": 150,
+   "width": 464,
+   "height": 288,
+   "source": "measured on the raw crop"
+  },
+  "distance": {
+   "ru": "Расстояние до лидера",
+   "en": "Distance to leader",
+   "x": 775,
+   "y": 58,
+   "width": 94,
+   "height": 50,
+   "source": "measured on the raw crop"
+  },
+  "stopRadius": {
+   "ru": "Радиус остановки",
+   "en": "Stop radius",
+   "x": 4,
+   "y": 609,
+   "width": 876,
+   "height": 22,
+   "source": "measured on the raw crop"
+  },
+  "align": {
+   "ru": "Поворот вместе с лидером",
+   "en": "Turn with the leader",
+   "x": 4,
+   "y": 654,
+   "width": 228,
+   "height": 20,
+   "source": "measured on the raw crop"
+  }
+ }
+}

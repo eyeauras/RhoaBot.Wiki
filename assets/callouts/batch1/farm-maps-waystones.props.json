@@ -1,0 +1,66 @@
+{
+ "src": "raw-farm-maps-waystones.webp",
+ "imageWidth": 885,
+ "imageHeight": 750,
+ "padding": {
+  "left": 0,
+  "top": 0,
+  "right": 0,
+  "bottom": 0
+ },
+ "radius": 0,
+ "color": "#f5a623",
+ "labelColor": "#1c1c1c",
+ "dim": 0,
+ "inflate": 4,
+ "stroke": 2,
+ "mark": "corners",
+ "highlights": [
+  {
+   "x": 196,
+   "y": 33,
+   "width": 252,
+   "height": 26,
+   "side": "right",
+   "label": "Диапазон тиров"
+  },
+  {
+   "x": 196,
+   "y": 94,
+   "width": 481,
+   "height": 72,
+   "side": "right",
+   "label": "Откуда брать"
+  },
+  {
+   "x": 196,
+   "y": 250,
+   "width": 481,
+   "height": 204,
+   "side": "right",
+   "label": "Действие по редкости"
+  },
+  {
+   "x": 199,
+   "y": 565,
+   "width": 406,
+   "height": 26,
+   "side": "right",
+   "label": "Vaal Orb с тира"
+  },
+  {
+   "x": 196,
+   "y": 676,
+   "width": 481,
+   "height": 72,
+   "side": "right",
+   "pad": [
+    4,
+    4,
+    1,
+    4
+   ],
+   "label": "Если что-то пошло не так"
+  }
+ ]
+}

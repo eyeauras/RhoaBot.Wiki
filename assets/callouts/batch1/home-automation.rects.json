@@ -1,0 +1,58 @@
+{
+ "image": {
+  "file": "raw-home-automation.webp",
+  "width": 1180,
+  "height": 300
+ },
+ "frame": "home-automation",
+ "purpose": "getting-started/first-launch.md, rhoamate/reflexes.md (+ ru): character page with feature sections, Automation switch with the Insert hotkey and profile selector",
+ "mapping": {
+  "source": "site/ui/home.png (2026-12-10 live-character capture, 2560x1600, app v0.2.451)",
+  "scale": 0.5,
+  "cropInScaled": {
+   "x": 60,
+   "y": 465,
+   "width": 1180,
+   "height": 300
+  },
+  "note": "Prototype: re-shoot with the Marketing capture suite (@portfolio92 home-connected-character) and re-measure the rects from CDP bounds."
+ },
+ "rects": {
+  "character": {
+   "ru": "Персонаж и зона",
+   "en": "Character and area",
+   "x": 28,
+   "y": 42,
+   "width": 262,
+   "height": 90,
+   "source": "measured on the raw crop"
+  },
+  "sections": {
+   "ru": "Настройки функций",
+   "en": "Feature settings",
+   "x": 34,
+   "y": 165,
+   "width": 328,
+   "height": 36,
+   "source": "measured on the raw crop"
+  },
+  "automation": {
+   "ru": "Автоматизация и её клавиша",
+   "en": "Automation and its hotkey",
+   "x": 28,
+   "y": 260,
+   "width": 334,
+   "height": 31,
+   "source": "measured on the raw crop"
+  },
+  "profile": {
+   "ru": "Профиль",
+   "en": "Profile",
+   "x": 925,
+   "y": 260,
+   "width": 250,
+   "height": 31,
+   "source": "measured on the raw crop"
+  }
+ }
+}

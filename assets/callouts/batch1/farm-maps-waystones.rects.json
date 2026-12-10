@@ -1,0 +1,67 @@
+{
+ "image": {
+  "file": "raw-farm-maps-waystones.webp",
+  "width": 885,
+  "height": 750
+ },
+ "frame": "farm-maps-waystones",
+ "purpose": "farm/maps.md, ru/farm/maps.md: map profile waystone section (tiers, tabs, per-rarity action, Vaal Orb, failure handling)",
+ "mapping": {
+  "source": "site/ui/farm-maps-mid.png (2026-12-10 live-character capture, 2560x2200, app v0.2.451)",
+  "scale": 0.5,
+  "cropInScaled": {
+   "x": 215,
+   "y": 200,
+   "width": 885,
+   "height": 750
+  },
+  "note": "Prototype: re-shoot with the Marketing capture suite (@portfolio93 farm-maps) and re-measure the rects from CDP bounds."
+ },
+ "rects": {
+  "tierRange": {
+   "ru": "Диапазон тиров",
+   "en": "Tier range",
+   "x": 196,
+   "y": 33,
+   "width": 252,
+   "height": 26,
+   "source": "measured on the raw crop"
+  },
+  "tabs": {
+   "ru": "Откуда брать",
+   "en": "Where to take them",
+   "x": 196,
+   "y": 94,
+   "width": 481,
+   "height": 72,
+   "source": "measured on the raw crop"
+  },
+  "rarityActions": {
+   "ru": "Действие по редкости",
+   "en": "Action per rarity",
+   "x": 196,
+   "y": 250,
+   "width": 481,
+   "height": 204,
+   "source": "measured on the raw crop"
+  },
+  "vaal": {
+   "ru": "Vaal Orb с тира",
+   "en": "Vaal Orb from tier",
+   "x": 199,
+   "y": 565,
+   "width": 406,
+   "height": 26,
+   "source": "measured on the raw crop"
+  },
+  "failures": {
+   "ru": "Если что-то пошло не так",
+   "en": "If something goes wrong",
+   "x": 196,
+   "y": 676,
+   "width": 481,
+   "height": 72,
+   "source": "measured on the raw crop"
+  }
+ }
+}
