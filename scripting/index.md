@@ -19,4 +19,4 @@ state, press keys, use flasks and draw over the game. Start with the first page.
 | [Script execution, waits and timers](/scripting/execution-and-waits) | `Sleep`, `WaitUntil`, timers, async code and what happens on stop. |
 | [Script best practices](/scripting/best-practices) | Rules that keep scripts correct, cheap and safe to stop. |
 | [Recipes](/recipes/index) | Complete scripts for common tasks. |
-| [API reference](/api/index) | Every global, type and method. Published by the build; do not edit by hand. |
+| API reference (`/api`) | Every global, type and method. Published here by the build; not available yet. |

@@ -26,11 +26,13 @@ PoEBane licenses keep working after the rename.
 
 1. Buy RhoaBot Follow in the [banka.gg](https://banka.gg) store. The key arrives by email right after payment.
 2. In the app, click the account icon at the bottom of the left panel. The **Login** window opens.
-3. Sign in with Discord, Twitch, Google or Yandex — the buttons at the top of the window. Or use your EyeAuras account on the **Account** tab, or enter the key on the **Key** tab.
+3. Sign in with the EyeAuras account you used in the store: on the **Account** tab, or with the Discord, Twitch, Google or Yandex button you use for that account. You can also sign in with the emailed key on the **Key** tab.
 
 ![Login window: sign-in buttons, Account and Key tabs](/assets/screens/login.webp)
 
 With browser or account sign-in the app remembers you. Key sign-in lasts until the app closes.
+
+After sign-in the account's license overview lists your licenses with their period. A key can also be entered there with **Activate key**. RhoaMate needs no license.
 
 ## What next
 

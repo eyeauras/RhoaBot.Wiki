@@ -42,10 +42,10 @@ dateCreated: 2026-12-10T00:00:00.000Z
 | Waystone tab | Откуда брать камни. |
 | Currency tab | Откуда брать валюту. |
 | Normal, Magic, Rare, Unique | Действие для камня этой редкости: **Skip** — пропустить, **Run as is** — запустить как есть, или улучшить и запустить: **Make magic — Transmutation**, **Make rare — Alchemy**, **Make rare — Augmentation, then Regal**, **Add a second modifier — Augmentation**, **Add modifiers — Exalted**. |
-| Already corrupted | Что делать с уже осквернённым камнем. По умолчанию — **Run as is, by the rule of its rarity**. |
+| Already corrupted | Что делать с уже осквернённым камнем, например **Run as is, by the rule of its rarity**. |
 | Unidentified | **Run unidentified waystones as they are**: оценивать неопознанные камни только по базовому тиру, редкости и осквернению. Scroll of Wisdom не тратится, запрещённые модификаторы не проверяются. Если выключено, каждый камень сначала опознаётся. |
 | Vaal Orb | **Corrupt rare waystones before running**: осквернять редкие камни перед запуском, начиная с указанного тира. Тир проверяется при выборе камня: если Vaal поднял его выше диапазона, камень всё равно запускается. |
-| Missing currency | Что делать, если не хватает валюты. По умолчанию — **Stop and report**. |
+| Missing currency | Что делать, если не хватает валюты, например **Stop and report**. |
 | Out of waystones | Что делать, когда камни закончились: **Stop and report the reason**. |
 
 ## Запрещённые модификаторы

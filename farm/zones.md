@@ -38,8 +38,8 @@ The bot clears the zone until it has seen 90% of its floor, opens a portal, come
 | Monster search radius | The bot goes after monsters within this distance from the character and ignores the ones farther away. |
 | Attack distance | The bot stops this far from a monster, in its line of sight, and leaves the attack to Reflexes. |
 | Seen part of the screen | The floor inside this central part of the screen counts as seen. A smaller value makes the bot walk closer to every corner; a larger one explores faster but can miss monsters near the screen edges. |
-| Unload to stash | When the backpack is full or wanted loot does not fit, open a town portal, unload the loot to the stash and return. |
-| Portal hotkey | Your town portal key. Leave it empty and the bot clicks the portal button on the game panel. |
+| Unload to stash | When the backpack is full or wanted loot does not fit, open a town portal, unload the loot to the stash and return. Needs **Auto stash** on as well: profile editor → **Items** → **Stash**. |
+| Portal hotkey | Your town portal key in the game. |
 | Farm mode | **Zones** farms the chosen zone. **Maps** runs [Atlas maps](/farm/maps). |
 | Farm area | Which zone to farm. |
 | Area explored | The zone is done when this share of its reachable floor has been seen. |

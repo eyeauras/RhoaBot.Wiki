@@ -28,10 +28,12 @@ RhoaMate и RhoaBot — одно приложение для Windows. Беспл
 ![Карточка найденной игры с кнопкой Attach и карточка Launch game](/assets/screens/home-attach.webp)
 
 1. Нажмите **Attach** на карточке игры.
-2. В окне **What would you like to do?** выберите новую карточку: **Reflexes**, **Follow** или **Farm**. Если вы уже настраивали этого персонажа, выберите сохранённую карточку в **Use an existing card**.
+2. В окне **What would you like to do?** выберите новую карточку: **Reflexes**, **Follow** или **Farm**.
 3. Если у вас уже есть профиль с настройками, выберите его в **Use an existing profile**.
 4. Нажмите **Next**. Для Reflexes откроется настройка правил — их можно задать ещё до того, как приложение увидит персонажа.
 5. Нажмите **Start**.
+
+Если вы уже настраивали этого персонажа, выберите сохранённую карточку в **Use an existing card** и нажмите **Start as…**.
 
 ![Окно What would you like to do?: существующая карточка или новая — Reflexes, Follow, Farm](/assets/screens/card-constructor.webp)
 

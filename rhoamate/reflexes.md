@@ -64,7 +64,7 @@ Where rules work is set with the gear button above the slots: **Settings** → *
 | Setting | What it does |
 | --- | --- |
 | Rule switch | Turns this slot's rule on or off. |
-| Load preset… | Loads a ready rule: **Empty slot**, **Life flask**, **Mana flask** for flasks, **Main attack** for skills. A preset replaces the slot's reaction, priority, conditions and cooldown. |
+| Load preset… | Loads a ready rule: **Empty slot**, **Life flask**, **Mana flask** for flasks, **Main attack** for skills. A preset replaces the slot's reaction, priority, conditions, cooldown and cooldown strategy. |
 | Priority (**High**, **Medium**, **Low**) | Which slot wins when several are ready. **High** goes before **Medium** and **Low** within the skills or within the flasks. With equal priorities, slot order decides. |
 | Health | Your remaining health. For example **Less than** 70 %. |
 | Energy shield | Your remaining energy shield. |
@@ -76,7 +76,7 @@ Where rules work is set with the gear button above the slots: **Settings** → *
 | Target | What to aim at, for example **Nearest Monster**. Skill and dodge slots. |
 | Reaction | **Tap** is a short press, **Hold** holds the key down. |
 | Cooldown | Pause in milliseconds before this slot can fire again. The button next to it picks a random pause between a minimum and a maximum. |
-| Cooldown strategy | When the pause starts. **Track Keypress** starts it when the key press ends. The other option waits until the skill action in the game ends, including manual casts. Neither confirms that the skill actually went off. |
+| Cooldown strategy | When the pause starts. **Track Keypress** starts it when the key press ends. |
 
 ## Overlay
 

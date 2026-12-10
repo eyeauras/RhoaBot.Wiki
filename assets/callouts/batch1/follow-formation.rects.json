@@ -48,9 +48,9 @@
   "stopRadius": {
    "ru": "Радиус остановки",
    "en": "Stop radius",
-   "x": 4,
+   "x": 214,
    "y": 609,
-   "width": 876,
+   "width": 666,
    "height": 22,
    "source": "measured on the raw crop"
   },

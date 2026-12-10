@@ -28,10 +28,12 @@ The app finds the running game by itself and shows it on the home page as a card
 ![Card of a found game with the Attach button, and the Launch game card](/assets/screens/home-attach.webp)
 
 1. Click **Attach** on the game card.
-2. In **What would you like to do?**, create a new card: **Reflexes**, **Follow** or **Farm**. If you have set this character up before, pick the saved card in **Use an existing card**.
+2. In **What would you like to do?**, create a new card: **Reflexes**, **Follow** or **Farm**.
 3. If you already have a profile with settings, choose it in **Use an existing profile**.
 4. Click **Next**. For Reflexes the rule editor opens — you can set rules even before the app sees the character.
 5. Click **Start**.
+
+If you have set this character up before, pick the saved card in **Use an existing card** and click **Start as…** instead.
 
 ![What would you like to do?: an existing card or a new one — Reflexes, Follow, Farm](/assets/screens/card-constructor.webp)
 

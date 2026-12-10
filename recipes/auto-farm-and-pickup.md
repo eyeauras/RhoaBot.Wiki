@@ -16,7 +16,7 @@ low and gives you an emergency-stop hotkey.
 
 ## Before you start
 
-- You have a RhoaBot Farm license.
+- Access to RhoaBot Farm. Farm is in closed testing and not on sale yet.
 - Farming is set up: see [Zone farming](/farm/zones) or [Map farming](/farm/maps).
 - Loot rules are set up: see [Pickit](/farm/pickit).
 

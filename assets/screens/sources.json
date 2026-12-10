@@ -2,7 +2,7 @@
   "note": "Prototype screenshots for the first RhoaBot.Wiki pages (2026-12-10). Replace each with the matching RhoaBot Marketing / UI Portfolio capture when the suite produces it. Crop is [x, y, width, height] in the scaled source pixels; WebP quality 88 (game still 78).",
   "screens": {
     "home-attach.webp": {"source": "UI Portfolio nightly 34202, portfolio73 0005-home-cards-and-unattached-process.png (1440x900, DPR 1)", "scale": 1, "crop": [488, 185, 500, 390], "replaceWith": "@portfolio73 home-cards-and-unattached-process"},
-    "card-constructor.webp": {"source": "UI Portfolio nightly 34202, portfolio61 0001-card-constructor.png", "scale": 1, "crop": [290, 40, 895, 480], "replaceWith": "@portfolio61 card-constructor"},
+    "card-constructor.webp": {"source": "UI Portfolio nightly 34202, portfolio61 0001-card-constructor.png", "scale": 1, "crop": [60, 40, 1125, 480], "replaceWith": "@portfolio61 card-constructor"},
     "login.webp": {"source": "UI Portfolio nightly 34202, portfolio49 0001-login-account-empty.png", "scale": 1, "crop": [528, 274, 430, 376], "replaceWith": "@portfolio49 login-account-empty"},
     "reflexes-attack-skill.webp": {"source": "site/ui/reflexes-skill.png (live character, 2560x1600, app v0.2.451)", "scale": 0.5, "crop": [215, 140, 890, 600], "replaceWith": "@portfolio90 reflexes-attack-skill"},
     "reflexes-area-type.webp": {"source": "UI Portfolio nightly 34202, portfolio71 0009-reflexes-live-profile-area.png", "scale": 1, "crop": [52, 190, 620, 115], "replaceWith": "@portfolio71 reflexes-live-profile-area"},

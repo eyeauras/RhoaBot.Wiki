@@ -17,13 +17,15 @@ Pickit is a list of loot rules. Each rule has conditions ("currency", "rare ring
 
 Inventory rules also apply to items you put into the backpack yourself.
 
+Which Pickit rule set a character uses, and whether it loots at all, is set in the profile editor → **Items** → **Pickup**: **Pickit** and **Auto loot**.
+
 ## Pick up everything worth at least 0.5 Divine
 
 1. On the character page, click **Pickit**.
 2. In **Loot rules**, click **+** to add a rule.
 3. On the right, click the pencil next to **Rule** and name the rule, for example "Worth at least 0.5 Divine".
 4. In **Common conditions**, tick **Market value** and set the minimum to 0.5 Divine Orb.
-5. Choose the decision — put it in the stash.
+5. In the rule editor, choose the decision **Stash**. The rule list then shows it as "… → Stash".
 6. Drag the rule by its handle on the left to the right place in the list.
 
 ![Pickit: the rule list on the left, the selected rule's conditions on the right](/assets/screens/pickit-rules.webp)

@@ -5,6 +5,7 @@
 // Put the frame's raw-*.png into public/, then:
 //   npx remotion still AnnotatedStill out/<frame>.png --props=<frame>.props.json --image-format=png
 // Highlight rects come from <frame>.rects.json (CDP getBoundingClientRect, DPR 1, see its "mapping").
+// Prototype frames may carry rects measured on the raw crop instead; their mapping.note says so and names the capture to re-shoot.
 // Batch1 changes vs pilot: label sides 'left'/'below', optional `align` for above/below plates, optional `gap` (connector length).
 // RhoaBot.Wiki: optional `mark: 'corners'` draws short rounded corner marks instead of a full box (the look of the accepted
 // EyeAuras.Wiki batch1 images); use it with `dim: 0` and zero `padding` for a plain crop. Default stays 'box'.

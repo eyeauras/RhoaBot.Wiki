@@ -42,10 +42,10 @@ The highest tier goes first; on a tie, the backpack's waystone. Currency is take
 | Waystone tab | Where to take waystones from. |
 | Currency tab | Where to take currency from. |
 | Normal, Magic, Rare, Unique | The action for a waystone of this rarity: **Skip**, **Run as is**, or improve and run it: **Make magic — Transmutation**, **Make rare — Alchemy**, **Make rare — Augmentation, then Regal**, **Add a second modifier — Augmentation**, **Add modifiers — Exalted**. |
-| Already corrupted | What to do with an already corrupted waystone. Default: **Run as is, by the rule of its rarity**. |
+| Already corrupted | What to do with an already corrupted waystone, for example **Run as is, by the rule of its rarity**. |
 | Unidentified | **Run unidentified waystones as they are**: judge unidentified waystones only by base tier, rarity and corruption. No Scroll of Wisdom is used and forbidden modifiers are not checked. When off, each waystone is identified first. |
 | Vaal Orb | **Corrupt rare waystones before running**, from the given tier. The tier is checked when a waystone is chosen: if Vaal raised it above the range, the waystone still runs. |
-| Missing currency | What to do when currency runs out. Default: **Stop and report**. |
+| Missing currency | What to do when currency runs out, for example **Stop and report**. |
 | Out of waystones | What to do when waystones run out: **Stop and report the reason**. |
 
 ## Forbidden modifiers
