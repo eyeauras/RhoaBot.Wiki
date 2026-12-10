@@ -100,7 +100,8 @@ dateCreated: 2026-12-10T00:00:00.000Z
 Use the EyeAuras.Wiki changelog shape: frontmatter whose `title` is only the version string
 (identical in RU and EN), one H1 with the release label, version and `[RU](/ru/changelogs/N)/[EN](/en/changelogs/N)`
 cross-links, a short intro, optional image, then a flat list of user-facing changes. Create both
-languages together. Historical PoEBane releases stay as they were published.
+languages together. Russian is the changelog source language; see [changelogs/README.md](changelogs/README.md).
+Releases 0.2.93–0.2.151 were imported from PoEBane.Wiki on 2026-12-10 and stay as published.
 
 ## Writing style
 
