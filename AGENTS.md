@@ -38,7 +38,7 @@ checks do not prove live rendering or publication.
 | RhoaBot Farm | Paid license, includes Follow. Farms zones and maps, loots with Pickit rules, unloads to stash. |
 
 - Use these exact names in prose. Do not write PoEBane in new pages; mention it only to explain
-  the rename (for example in a FAQ entry or a historical changelog).
+  the rename (for example in a FAQ entry). Changelogs never mention it.
 - Describe only shipped behavior. Settings the app marks "not available in this version" are
   documented as not available yet, never as features.
 - Path of Exile 2, Grinding Gear Games and game terms keep their official English names.
@@ -99,9 +99,15 @@ dateCreated: 2026-12-10T00:00:00.000Z
 
 Use the EyeAuras.Wiki changelog shape: frontmatter whose `title` is only the version string
 (identical in RU and EN), one H1 with the release label, version and `[RU](/ru/changelogs/N)/[EN](/en/changelogs/N)`
-cross-links, a short intro, optional image, then a flat list of user-facing changes. Create both
+cross-links, an optional short feature intro and image, then user-facing changes in product
+sections: `## RhoaMate` first, then `## RhoaBot`, each only when that product has changes.
+RhoaMate and RhoaBot share one changelog feed and build counter; shared changes users notice go
+under RhoaMate only, whichever channel shipped the build. No meta-commentary (publishing channel,
+"first build", "no changes") and no former product name. Builds without user-facing changes get
+no page. Create both
 languages together. Russian is the changelog source language; see [changelogs/README.md](changelogs/README.md).
-Releases 0.2.93–0.2.151 were imported from PoEBane.Wiki on 2026-12-10 and stay as published.
+Releases 0.2.93–0.2.151 were imported from PoEBane.Wiki on 2026-12-10 and rewritten into product
+sections on 2026-12-12.
 
 ## Writing style
 
