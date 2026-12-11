@@ -14,17 +14,17 @@ RhoaMate and RhoaBot share one changelog feed and one build counter. Every note 
 * **[Follow]** ...
 ```
 
-- RhoaMate comes first, then RhoaBot. Omit a section that has no entries for the build.
-- RhoaMate covers the free helper (Reflexes, OSD and nameplates, radar, statistics) and shared parts users notice (interface, profiles, sign-in, updates, reports, stability, game patch support). Do not repeat a shared change in the RhoaBot section.
+- RhoaMate comes first, then RhoaBot. A section appears only when that product has changes in the build.
+- RhoaMate covers the free helper (Reflexes, OSD and nameplates, radar, statistics) and shared parts users notice (interface, profiles, sign-in, updates, reports, stability, game patch support). This holds whichever channel published the build. Do not repeat a shared change in the RhoaBot section.
 - RhoaBot covers automation: Follow, Formation, Pickup, Pickit, Stash, Quest, Resurrection, Evade, Farm, scripts, Blueprints, Studio and its AI assistant, MCP, DevTools, Replay and licensing of these.
-- A build published to one product's channel only says so in its introduction.
-- Use `* **[Component]** text` entries. Write current product names; mention PoEBane only to explain the rename.
+- Use `* **[Component]** text` entries. Write current product names only; never mention the former product name in notes, tags or descriptions.
+- No meta-commentary: do not write which channel published a build, that a build is the first of its kind, that nothing changed, or where else changes are described.
 
-Use the EyeAuras release heading and version-only frontmatter title, identical in RU and EN. Frontmatter `description` is `RhoaMate and RhoaBot <version> release notes` (RU: `Изменения RhoaMate и RhoaBot <version>`); tags are `RhoaMate, RhoaBot, changelog, alpha`. A feature introduction is optional. Include it only when there is a substantial user-facing capability or release fact worth explaining; do not repeat the fixes list or add filler such as "maintenance release" or "no new features". When an introduction is present, follow it with a horizontal rule and the product sections. Otherwise place the product sections directly after the release heading. Apply the same structure in RU and EN.
+Use the EyeAuras release heading and version-only frontmatter title, identical in RU and EN. Frontmatter `description` is `RhoaMate and RhoaBot <version> release notes` (RU: `Изменения RhoaMate и RhoaBot <version>`); tags are `RhoaMate, RhoaBot, changelog, alpha`. A feature introduction is optional. Include it only when there is a substantial user-facing capability worth explaining; do not repeat the fixes list or add filler such as "maintenance release" or "no new features". When an introduction is present, follow it with a horizontal rule and the product sections. Otherwise place the product sections directly after the release heading. Apply the same structure in RU and EN.
 
-A published build without user-facing changes keeps its page with one sentence saying so instead of product sections.
+A build without user-facing changes gets no page. Keep its provenance row and mark it "no user-facing changes, not published".
 
-Notes 0.2.93–0.2.151 were authored on 2026-09-08 for PoEBane and rewritten into product sections on 2026-12-12. Frontmatter dates record the successful release publication time in UTC. The release feed was checked at https://files.eyeauras.net/poebane/alpha/RELEASES-LIST.
+Notes 0.2.93–0.2.151 were authored on 2026-09-08 and rewritten into product sections on 2026-12-12; the pages for 0.2.102, 0.2.107 and 0.2.121 were removed because those builds only changed the build pipeline. Frontmatter dates record the successful release publication time in UTC. The release feed was checked at https://files.eyeauras.net/poebane/alpha/RELEASES-LIST.
 
 The first entry is 0.2.93, the first traceable successful publication after the requested 0.2.72 starting point. Packages 0.2.72–0.2.75 exist in the feed, but no reliable source revision was established for them, so they are omitted by agreement. There were no Git tags in the inspected source repository. The 0.2.93 entry is an included-capabilities baseline rather than a claim that all listed features first appeared in that release. Later entries use changes since the preceding published release. Unpublished build numbers are omitted.
 
@@ -33,11 +33,11 @@ Builds after 0.2.151 were added on 2026-12-12 from the public feeds https://file
 | Version | Published UTC | Source revision | TeamCity publication or evidence |
 | --- | --- | --- | --- |
 | 0.2.93 | 20260905T005932+0000 | [7bc5ca643a3d9695fd55b1f4c8e50edc6a267188](https://github.com/eyeauras/PoEBane.Rust/commit/7bc5ca643a3d9695fd55b1f4c8e50edc6a267188) | [Build 31322](https://build.eyeauras.net/viewLog.html?buildId=31322) |
-| 0.2.102 | 20260905T050505+0000 | [fce0eb084f5141c816daa3def628c8c3ce896119](https://github.com/eyeauras/PoEBane.Rust/commit/fce0eb084f5141c816daa3def628c8c3ce896119) | [Build 31352](https://build.eyeauras.net/viewLog.html?buildId=31352) |
-| 0.2.107 | 20260905T102759+0000 | [f1d1d647104967403aa2ad224d0114dcf8afc9cc](https://github.com/eyeauras/PoEBane.Rust/commit/f1d1d647104967403aa2ad224d0114dcf8afc9cc) | [Build 31367](https://build.eyeauras.net/viewLog.html?buildId=31367) |
+| 0.2.102 | 20260905T050505+0000 | [fce0eb084f5141c816daa3def628c8c3ce896119](https://github.com/eyeauras/PoEBane.Rust/commit/fce0eb084f5141c816daa3def628c8c3ce896119) | [Build 31352](https://build.eyeauras.net/viewLog.html?buildId=31352); no user-facing changes, not published |
+| 0.2.107 | 20260905T102759+0000 | [f1d1d647104967403aa2ad224d0114dcf8afc9cc](https://github.com/eyeauras/PoEBane.Rust/commit/f1d1d647104967403aa2ad224d0114dcf8afc9cc) | [Build 31367](https://build.eyeauras.net/viewLog.html?buildId=31367); no user-facing changes, not published |
 | 0.2.116 | 20260905T123719+0000 | [29bd6a91ab4442437e60b5d0fc8dd277b1d57586](https://github.com/eyeauras/PoEBane.Rust/commit/29bd6a91ab4442437e60b5d0fc8dd277b1d57586) | [Build 31386](https://build.eyeauras.net/viewLog.html?buildId=31386) |
 | 0.2.118 | 20260905T133537+0000 | [1997d8819e9b8410ed11caefe52e006aa666cb10](https://github.com/eyeauras/PoEBane.Rust/commit/1997d8819e9b8410ed11caefe52e006aa666cb10) | [Build 31397](https://build.eyeauras.net/viewLog.html?buildId=31397) |
-| 0.2.121 | 20260905T135047+0000 | [dddff3627a0158dcf6a901c2be2c16aa3f115fff](https://github.com/eyeauras/PoEBane.Rust/commit/dddff3627a0158dcf6a901c2be2c16aa3f115fff) | [Build 31400](https://build.eyeauras.net/viewLog.html?buildId=31400) |
+| 0.2.121 | 20260905T135047+0000 | [dddff3627a0158dcf6a901c2be2c16aa3f115fff](https://github.com/eyeauras/PoEBane.Rust/commit/dddff3627a0158dcf6a901c2be2c16aa3f115fff) | [Build 31400](https://build.eyeauras.net/viewLog.html?buildId=31400); no user-facing changes, not published |
 | 0.2.130 | 20260905T191412+0000 | [e747d5a05e94d3330e37fd0e1a9366569ccab859](https://github.com/eyeauras/PoEBane.Rust/commit/e747d5a05e94d3330e37fd0e1a9366569ccab859) | [Build 31422](https://build.eyeauras.net/viewLog.html?buildId=31422) |
 | 0.2.131 | 20260905T224947+0000 | [9aa62ced58410023e8ffde6e62faeb2c8a3f98df](https://github.com/eyeauras/PoEBane.Rust/commit/9aa62ced58410023e8ffde6e62faeb2c8a3f98df) | [Build 31425](https://build.eyeauras.net/viewLog.html?buildId=31425) |
 | 0.2.132 | 20260906T001957+0000 | [c94db3361765bdfdc552ed94246cfe7ef9837e4c](https://github.com/eyeauras/PoEBane.Rust/commit/c94db3361765bdfdc552ed94246cfe7ef9837e4c) | [Build 31430](https://build.eyeauras.net/viewLog.html?buildId=31430) |
@@ -64,5 +64,5 @@ Builds after 0.2.151 were added on 2026-12-12 from the public feeds https://file
 | 0.2.472 | 20261211T111340+0000 | [2edf16d94769e58e38202d69905e7c797da06c0b](https://github.com/iXab3r/RhoaMate/commit/2edf16d94769e58e38202d69905e7c797da06c0b) | Closest main commit before publication; signed 11:08:33 UTC |
 | 0.2.520 | 20261211T203444+0000 | [8dc5c1c8e54a03be8bd5e82ff2899dcafeb8fc65](https://github.com/iXab3r/RhoaMate/commit/8dc5c1c8e54a03be8bd5e82ff2899dcafeb8fc65) | RhoaBot feed; closest main commit before publication; signed 20:13:41 UTC |
 | 0.2.521 | 20261211T203656+0000 | [2efc0dc0d546f3466b9cb97c00822470a7109167](https://github.com/iXab3r/RhoaMate/commit/2efc0dc0d546f3466b9cb97c00822470a7109167) | RhoaMate feed; closest main commit before publication; signed 20:25:35 UTC |
-| 0.2.522 | 20261211T210905+0000 | [333d814a975752449a2027267238ab258821affc](https://github.com/iXab3r/RhoaMate/commit/333d814a975752449a2027267238ab258821affc) | RhoaMate feed; closest main commit before publication; signed 21:04:18 UTC |
+| 0.2.522 | 20261211T210905+0000 | [333d814a975752449a2027267238ab258821affc](https://github.com/iXab3r/RhoaMate/commit/333d814a975752449a2027267238ab258821affc) | RhoaMate feed; closest main commit before publication; signed 21:04:18 UTC; no user-facing changes, not published |
 | 0.2.525 | 20261211T214002+0000 | [a826dc0789ce0ce3ca85512f0b8128c721cf8aba](https://github.com/iXab3r/RhoaMate/commit/a826dc0789ce0ce3ca85512f0b8128c721cf8aba) | RhoaBot feed; closest main commit before publication; signed 21:34:08 UTC |
