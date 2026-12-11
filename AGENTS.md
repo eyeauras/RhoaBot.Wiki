@@ -99,9 +99,12 @@ dateCreated: 2026-12-10T00:00:00.000Z
 
 Use the EyeAuras.Wiki changelog shape: frontmatter whose `title` is only the version string
 (identical in RU and EN), one H1 with the release label, version and `[RU](/ru/changelogs/N)/[EN](/en/changelogs/N)`
-cross-links, a short intro, optional image, then a flat list of user-facing changes. Create both
+cross-links, an optional short intro and image, then user-facing changes in product sections:
+`## RhoaMate` first, then `## RhoaBot`, omitting an empty section. RhoaMate and RhoaBot share one
+changelog feed and build counter; shared changes users notice go under RhoaMate only. Create both
 languages together. Russian is the changelog source language; see [changelogs/README.md](changelogs/README.md).
-Releases 0.2.93–0.2.151 were imported from PoEBane.Wiki on 2026-12-10 and stay as published.
+Releases 0.2.93–0.2.151 were imported from PoEBane.Wiki on 2026-12-10 and rewritten into product
+sections on 2026-12-12.
 
 ## Writing style
 
