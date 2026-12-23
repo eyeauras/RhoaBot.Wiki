@@ -1,8 +1,8 @@
 ---
 title: First launch
-description: How to download RhoaMate, attach the game and turn on your first rule
+description: How to download RhoaMate, connect the game and turn on your first rule
 published: true
-date: 2026-12-23T00:00:00.000Z
+date: 2026-12-23T16:00:00.000Z
 tags: rhoamate, rhoabot, getting started, ai-translated
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
@@ -16,18 +16,26 @@ RhoaMate and RhoaBot are two Windows apps that look and work alike. Take RhoaMat
 
 1. Open the [RhoaMate](https://rhoa.bot/en/product/rhoamate) or [RhoaBot Follow](https://rhoa.bot/en/product/rhoabot-follow) page and click **Download Alpha**.
 2. Unpack the archive into any folder and run the app.
-3. Start Path of Exile 2 and enter the game with your character. You can also start the game from the app: the **Launch game** card on the home page.
+3. Start Path of Exile 2 and enter the game with your character.
 
 Both apps are in alpha: new builds come out often, and the app updates itself.
 
-## Attach the game
+## Connect the game
 
-The app finds the running game by itself and shows it on the home page as a card: character name, level, area and process number.
+### RhoaMate
 
-![Card of a found game with the Attach button, and the Launch game card](/assets/screens/home-attach.webp)
+RhoaMate connects by itself once your character is in the game. For a new character it creates a profile with two Reflexes rules: the life flask at 60% health or below and the mana flask at 50% mana or below.
 
-1. Click **Attach** on the game card.
-2. In **What would you like to do?**, create a new card. RhoaMate has one, **Reflexes**. RhoaBot also has **Follow** and **Farm**.
+![RhoaMate home page with a connected character](/assets/screens/home-rhoamate.webp)
+
+Automation is on right away for a new character, so RhoaMate starts drinking flasks in combat areas. To turn it off, press **Insert** or use the **Automation** switch.
+
+If several game windows are open, choose the one you need in the title bar.
+
+### RhoaBot
+
+1. Click **Set up** on the home page.
+2. In **What would you like to do?**, choose a new card: **Reflexes**, **Follow** or **Farm**.
 3. If you already have a profile with settings, choose it in **Use an existing profile**.
 4. Click **Next**. For Reflexes the rule editor opens — you can set rules even before the app sees the character.
 5. Click **Start**.
@@ -40,7 +48,7 @@ The card is saved. Next time the app recognizes the character by itself.
 
 ## The character page
 
-After attaching, the character page opens. All settings start here.
+Once the game is connected, the character page opens. All settings start here.
 
 ![Character page: feature sections, Automation with the Insert hotkey, and the profile](/assets/callouts/batch1/en/home-automation.webp)
 
