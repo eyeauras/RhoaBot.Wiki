@@ -2,13 +2,13 @@
 title: Map farming
 description: RhoaBot Farm runs Atlas maps with waystones and improves the waystones with currency by your rules
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: rhoabot, farm, maps, waystones, ai-translated
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
 ---
 
-> RhoaBot Farm is not on sale yet: it is in closed testing. This page describes how it works now.
+> RhoaBot Farm is in development. Map farming needs a license, and licenses are not on sale yet: ask for a free test key in [Discord](https://discord.gg/zMukebEG8C).
 {.is-warning}
 
 # Map farming

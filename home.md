@@ -2,7 +2,7 @@
 title: RhoaBot
 description: Documentation for RhoaMate and RhoaBot, helpers for Path of Exile 2
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: rhoabot, rhoamate, path of exile 2
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
@@ -14,9 +14,9 @@ RhoaMate and RhoaBot are helpers for Path of Exile 2. They read the game state a
 
 | Product | What it does |
 | --- | --- |
-| RhoaMate | Free. Drinks flasks, uses skills and dodges by your rules while you play yourself. |
-| RhoaBot Follow | Your extra characters follow the party leader, keep their place in formation and fight. |
-| RhoaBot Farm | Clears zones and maps on its own, picks up loot by your rules and unloads it to the stash. Includes Follow. Not on sale yet. |
+| RhoaMate | Free. Drinks flasks, uses skills and dodges by your rules while you play yourself. Shows a radar, the area layout and nameplates over the game. |
+| RhoaBot Follow | Your extra characters follow the party leader, keep their place in formation, fight and pick up loot. Free in the campaign acts. |
+| RhoaBot Farm | Clears zones and maps on its own, picks up loot by your rules and unloads it to the stash. Includes Follow. In development. |
 
 RhoaMate was previously part of PoEBane. RhoaBot is the new name of the paid PoEBane edition; existing Follow and Farm licenses keep working.
 
@@ -26,18 +26,20 @@ RhoaMate was previously part of PoEBane. RhoaBot is the new name of the paid PoE
 
 1. [Download the app and attach the game](/getting-started/first-launch).
 2. [Set up a life flask in Reflexes](/rhoamate/reflexes) — takes a couple of minutes.
-3. For companions and farming — [licenses and sign-in](/getting-started/licenses).
+3. [Set up the radar](/rhoamate/radar).
+4. For companions and farming — [licenses and sign-in](/getting-started/licenses).
 
 ## Sections
 
 | Section | What is there |
 | --- | --- |
 | [Reflexes](/rhoamate/reflexes) | Flasks, skills and dodge by rule. Free. |
-| [Radar](/rhoamate/radar) | Coming soon to RhoaMate. |
+| [Radar](/rhoamate/radar) | Area layout and routes to quests, bosses, rewards and exits. Free. |
 | [RhoaBot Follow](/follow/follow) | A companion follows the leader and keeps formation. |
 | [Zone farming](/farm/zones) | RhoaBot Farm clears a zone in a loop. |
 | [Map farming](/farm/maps) | Atlas maps, waystones and how to improve them. |
 | [Pickit](/farm/pickit) | What to pick up and where it goes. |
 | [Scripting](/scripting/index) | Your own rules in TypeScript. |
 | [Recipes](/recipes/index) | Ready scripts for specific tasks. |
+| [Changelogs](/changelogs) | What changed in each build. |
 | [FAQ](/faq) | Short answers. |

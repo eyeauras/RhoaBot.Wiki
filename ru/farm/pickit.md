@@ -2,14 +2,14 @@
 title: Pickit
 description: Правила Pickit решают, что бот поднимает с земли и что делает с каждым предметом
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: rhoabot, farm, pickit, добыча
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
 ---
 
-> Pickit входит в RhoaBot Farm, а он пока не продаётся: идёт закрытое тестирование. Страница описывает, как Pickit работает сейчас.
-{.is-warning}
+> Pickit входит в RhoaBot Follow и RhoaBot Farm. В актах кампании он работает бесплатно.
+{.is-info}
 
 # Pickit — что поднимать и куда девать
 

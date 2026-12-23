@@ -2,7 +2,7 @@
 title: Auto farm and pickup
 description: Run farming and loot pickup from the app, and use a script to stop automation on low life or a hotkey
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: rhoabot, scripting, farm, automation, recipe
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
@@ -16,7 +16,7 @@ low and gives you an emergency-stop hotkey.
 
 ## Before you start
 
-- Access to RhoaBot Farm. Farm is in closed testing and not on sale yet.
+- RhoaBot with a license: scripts run in the game only with one. See [Licenses](/getting-started/licenses).
 - Farming is set up: see [Zone farming](/farm/zones) or [Map farming](/farm/maps).
 - Loot rules are set up: see [Pickit](/farm/pickit).
 

@@ -2,14 +2,14 @@
 title: Pickit
 description: Pickit rules decide what the bot picks up and what happens to every item
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: rhoabot, farm, pickit, loot, ai-translated
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
 ---
 
-> Pickit is part of RhoaBot Farm, which is not on sale yet: it is in closed testing. This page describes how Pickit works now.
-{.is-warning}
+> Pickit is part of RhoaBot Follow and RhoaBot Farm. In the campaign acts it works for free.
+{.is-info}
 
 # Pickit — what to pick up and where it goes
 
