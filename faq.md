@@ -2,7 +2,7 @@
 title: FAQ
 description: Short answers about RhoaMate, RhoaBot, licenses and Reflexes
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: rhoamate, rhoabot, faq, ai-translated
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
@@ -12,19 +12,19 @@ dateCreated: 2026-12-10T00:00:00.000Z
 
 ## What happened to PoEBane?
 
-PoEBane was renamed. The free part is now called RhoaMate, the paid part RhoaBot: RhoaBot Follow and RhoaBot Farm. PoEBane licenses keep working. In this version the app's window title still says PoEBane.
+PoEBane was renamed. The free part is now called RhoaMate, the paid part RhoaBot: RhoaBot Follow and RhoaBot Farm. PoEBane licenses keep working.
 
 ## Is RhoaMate really free?
 
-Yes, and it will stay free. No trial period and no time limits. The radar will be free too when it ships.
+Yes, and it will stay free. No trial period and no time limits. The radar and Terrain Overlay are free too.
 
 ## How many Follow licenses do I need?
 
 One per game instance that runs Follow. Three companions need three licenses. A license lasts 7 or 31 days. See [Licenses and sign-in](/getting-started/licenses).
 
-## Where can I buy RhoaBot Farm?
+## Where can I buy RhoaBot Follow or Farm?
 
-Nowhere yet: Farm is in closed testing. When it goes on sale, it will include everything from Follow.
+Nowhere yet: licenses are not on sale. Zone farming in the campaign acts works for free. For a free test key, ask in [Discord](https://discord.gg/zMukebEG8C).
 
 ## Reflexes does not press anything. What should I check?
 

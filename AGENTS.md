@@ -2,7 +2,7 @@
 title: AGENTS
 description:
 published: false
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: internal
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
@@ -33,9 +33,9 @@ checks do not prove live rendering or publication.
 
 | Name | What it is |
 | --- | --- |
-| RhoaMate | Free helper for manual play: Reflexes (flasks, skills, dodge), overlay, radar (coming). Always free. |
-| RhoaBot Follow | Paid license. Companions follow the party leader, keep a formation and fight with Reflexes. Includes RhoaMate features. |
-| RhoaBot Farm | Paid license, includes Follow. Farms zones and maps, loots with Pickit rules, unloads to stash. |
+| RhoaMate | Free helper for manual play: Reflexes (flasks, skills, dodge), nameplates, radar, Terrain Overlay. Always free and without a license, so its pages do not talk about licenses. |
+| RhoaBot Follow | Free in campaign acts, a license unlocks it everywhere. Companions follow the party leader, keep a formation and fight with Reflexes. Includes RhoaMate features. |
+| RhoaBot Farm | Zone farming is free in campaign acts, map farming needs a license. Includes Follow. Farms zones and maps, loots with Pickit rules, unloads to stash. |
 
 - Use these exact names in prose. Do not write PoEBane in new pages; mention it only to explain
   the rename (for example in a FAQ entry). Changelogs never mention it.

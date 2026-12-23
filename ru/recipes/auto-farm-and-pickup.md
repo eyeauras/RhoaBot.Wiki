@@ -2,7 +2,7 @@
 title: Автофарм и подбор лута
 description: Фарм и подбор лута работают из приложения, а скрипт останавливает автоматизацию при низком здоровье или по горячей клавише
 published: true
-date: 2026-12-10T00:00:00.000Z
+date: 2026-12-23T00:00:00.000Z
 tags: rhoabot, scripting, farm, automation, recipe, ai-translated
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
@@ -16,7 +16,7 @@ dateCreated: 2026-12-10T00:00:00.000Z
 
 ## Что нужно заранее
 
-- Доступ к RhoaBot Farm. Farm на закрытом тестировании и пока не продаётся.
+- RhoaBot с лицензией: без неё скрипты в игре не запускаются. См. [Лицензии](/ru/getting-started/licenses).
 - Настроен фарм: см. [Фарм зон](/ru/farm/zones) или [Фарм карт](/ru/farm/maps).
 - Настроены правила лута: см. [Pickit](/ru/farm/pickit).
 
