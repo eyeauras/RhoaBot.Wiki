@@ -21,6 +21,19 @@ RhoaMate and RhoaBot share one changelog feed and one build counter. Every note 
 - No meta-commentary: do not write which channel published a build, that a build is the first of its kind, that nothing changed, or where else changes are described.
 - Name only RhoaMate and RhoaBot. Do not name other products: other bots or game tools, AI assistants and their vendors, third-party drivers or input hardware brands. Describe the capability instead ("AI assistant", "input driver"). Game platforms (Steam, Kakao Games, Epic Games Store) are fine.
 
+## RhoaSwarm
+
+RhoaSwarm has its own build counter (0.1.N) and its own notes: `ru/changelogs/rhoaswarm/<N>.md` and `changelogs/rhoaswarm/<N>.md`, for example `1.md` with the title `0.1.1`. The rules above and below apply with these differences:
+
+- Name RhoaSwarm only and use no product sections: the entries follow the heading or the introduction directly.
+- The language links are `[RU](/ru/changelogs/rhoaswarm/N)/[EN](/en/changelogs/rhoaswarm/N)`. Images live in `assets/changelogs/rhoaswarm/<N>/`.
+- `description` is `RhoaSwarm <version> release notes` (RU: `Изменения RhoaSwarm <version>`); tags are `RhoaSwarm, changelog, alpha`.
+- Never put a RhoaSwarm note into the shared folder: the site and installed RhoaMate and RhoaBot applications would show it as their own.
+
+`changelogs/rhoaswarm.md` and its Russian counterpart name the folder in the site menu. They stay `published: false` until the first published RhoaSwarm build. With the first note set both to `published: true`, add RhoaSwarm to `changelogs.md` and `ru/changelogs.md`, and select the folder in the product's patch notes settings on the site.
+
+## Headings and frontmatter
+
 Use the EyeAuras release heading and version-only frontmatter title, identical in RU and EN. Frontmatter `description` is `RhoaMate and RhoaBot <version> release notes` (RU: `Изменения RhoaMate и RhoaBot <version>`); tags are `RhoaMate, RhoaBot, changelog, alpha`. A feature introduction is optional. Include it only when there is a substantial user-facing capability worth explaining; do not repeat the fixes list or add filler such as "maintenance release" or "no new features". When an introduction is present, follow it with a horizontal rule and the product sections. Otherwise place the product sections directly after the release heading. Apply the same structure in RU and EN.
 
 A build without user-facing changes gets no page. Keep its provenance row and mark it "no user-facing changes, not published".
