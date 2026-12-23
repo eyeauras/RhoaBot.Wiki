@@ -2,7 +2,7 @@
 title: Reflexes
 description: Reflexes drinks flasks, uses skills and dodges by your rules. How to set up a life flask, an attack and a dodge
 published: true
-date: 2026-12-23T00:00:00.000Z
+date: 2026-12-23T16:00:00.000Z
 tags: rhoamate, reflexes, flasks, skills, ai-translated
 editor: markdown
 dateCreated: 2026-12-10T00:00:00.000Z
@@ -16,7 +16,7 @@ Reflexes is also part of the paid RhoaBot Follow and RhoaBot Farm: companions an
 
 ## Drink a life flask below 70% health
 
-First start Path of Exile 2, enter the game with your character and attach the game to RhoaMate — see [First launch](/getting-started/first-launch). The flask must be on your belt.
+First start Path of Exile 2, enter the game with your character and wait until RhoaMate connects — see [First launch](/getting-started/first-launch). The flask must be on your belt.
 
 New profiles already have the life flask at 60% or below and the mana flask at 50% or below. To change the threshold:
 
@@ -24,7 +24,7 @@ New profiles already have the life flask at 60% or below and the mana flask at 5
 2. At the top, click the first flask slot — **HP**. Its rule opens below.
 3. Tick **Health**, choose **Less than** and enter **70 %**.
 4. Make sure the rule switch to the left of the slot name is on.
-5. Go back to the character page and turn **Automation** on — with the switch or the **Insert** key.
+5. Go back to the character page and check that **Automation** is on. You can switch it there or with the **Insert** key.
 
 ![Life flask rule: slot, condition, reaction and cooldown](/assets/callouts/batch1/en/reflexes-life-flask.webp)
 
