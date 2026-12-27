@@ -91,6 +91,7 @@ Reflexes входит и в платные RhoaBot Follow и RhoaBot Farm: та�
 
 ## Что дальше
 
+- [Автофласки и автоскиллы](/ru/guides/auto-flask) — короткая настройка с нуля.
 - [Радар](/ru/rhoamate/radar) — контуры зоны и маршруты, тоже бесплатно.
 - [Спутник, который идёт за лидером](/ru/follow/follow) — RhoaBot Follow.
 - [Частые вопросы](/ru/faq)

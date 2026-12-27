@@ -29,6 +29,12 @@ RhoaMate was previously part of PoEBane. RhoaBot is the new name of the paid PoE
 3. [Set up the radar](/rhoamate/radar).
 4. For companions and farming — [licenses and sign-in](/getting-started/licenses).
 
+## Guides
+
+- [Auto flask and auto skills in PoE 2](/guides/auto-flask)
+- [Radar (maphack) for PoE 2](/guides/radar)
+- [Follow bot for PoE 2](/guides/follow-bot)
+
 ## Sections
 
 | Section | What is there |

@@ -78,5 +78,6 @@ RhoaBot Follow превращает ваших дополнительных пе
 
 ## Что дальше
 
+- [Follow-бот для PoE 2](/ru/guides/follow-bot) — что понадобится и как настроить спутника с нуля.
 - [Reflexes](/ru/rhoamate/reflexes) — правила атаки и флаконов для спутника.
 - [Фарм зон](/ru/farm/zones) — RhoaBot Farm.
