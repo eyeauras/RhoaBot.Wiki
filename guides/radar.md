@@ -1,16 +1,16 @@
 ---
-title: Radar (maphack) for Path of Exile 2 (PoE 2)
-description: "How to see the whole area map in PoE 2: exits, bosses, rewards and the way to your quest target. Free, and what the game's rules say about it"
+title: "Path of Exile 2 (PoE 2) radar: map reveal overlay"
+description: "How to reveal the whole area map in PoE 2 with a free overlay: exits, bosses, rewards and the way to your quest target. And what the game's rules say"
 published: true
 date: 2026-12-27T00:00:00.000Z
-tags: rhoamate, radar, map, maphack, path of exile 2, poe 2, ai-translated
+tags: rhoamate, radar, map reveal, overlay, maphack, path of exile 2, poe 2, ai-translated
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
 
-# Radar (maphack) for Path of Exile 2 (PoE 2)
+# Path of Exile 2 (PoE 2) radar: map reveal overlay
 
-A radar shows the map of an area you have not explored yet. It draws right on the game's own map: where the walls are, where the exit is, where the boss is and how to get there. People also call this a maphack.
+A radar reveals the map of an area you have not explored yet. It is an overlay on the game's own map: it shows where the walls are, where the exit is, where the boss is and how to get there. People also call this a map reveal or a maphack.
 
 In PoE 2 itself the unexplored part of the map is hidden, and areas are built anew each time, so you have to search for the exit. This page shows how to turn on the radar in [RhoaMate](https://rhoa.bot/en/product/rhoamate). It is free, on Atlas maps too.
 
