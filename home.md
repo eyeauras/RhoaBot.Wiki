@@ -35,6 +35,8 @@ RhoaMate was previously part of PoEBane. RhoaBot is the new name of the paid PoE
 - [Radar (maphack) for PoE 2](/guides/radar)
 - [Follow bot for PoE 2](/guides/follow-bot)
 - [Farm bot for PoE 2](/guides/farm-bot)
+- [Multiple PoE 2 windows on one PC](/guides/multiple-windows)
+- [Smoother for PoE 2: remove fog, shadows and effects](/guides/smoother)
 
 ## Sections
 
