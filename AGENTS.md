@@ -61,6 +61,7 @@ checks do not prove live rendering or publication.
 | `/farm` | Zone farming, map farming (waystones), Pickit loot rules, stash unloading |
 | `/scripting` | Writing scripts: concepts, execution and waits, best practices |
 | `/recipes` | One complete user story per page, from UI setup to scripts |
+| `/guides` | Answers to common player questions, written for search: one question per page |
 | `/faq.md` | Short answers to common questions |
 | `/changelogs` | RhoaMate and RhoaBot release notes, one page per build |
 | `/changelogs/rhoaswarm` | RhoaSwarm release notes, one page per build |
