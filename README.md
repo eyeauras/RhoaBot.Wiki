@@ -1,5 +1,7 @@
 # RhoaBot Wiki
 
+**Website and downloads: [rhoa.bot](https://rhoa.bot/en)** · [Docs](https://rhoa.bot/en/docs) · [Discord](https://discord.gg/zMukebEG8C)
+
 Documentation for **RhoaMate** and **RhoaBot** — Path of Exile 2 helpers formerly known as PoEBane.
 
 | Product | What it is |
