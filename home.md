@@ -34,6 +34,7 @@ RhoaMate was previously part of PoEBane. RhoaBot is the new name of the paid PoE
 - [Auto flask and auto skills in PoE 2](/guides/auto-flask)
 - [Radar (maphack) for PoE 2](/guides/radar)
 - [Follow bot for PoE 2](/guides/follow-bot)
+- [Farm bot for PoE 2](/guides/farm-bot)
 
 ## Sections
 

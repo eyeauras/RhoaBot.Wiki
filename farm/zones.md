@@ -56,5 +56,6 @@ What to pick up from the ground is decided by [Pickit rules](/farm/pickit).
 
 ## What next
 
+- [Farm bot for PoE 2](/guides/farm-bot) — a short setup from scratch.
 - [Map farming](/farm/maps)
 - [Pickit — loot rules](/farm/pickit)

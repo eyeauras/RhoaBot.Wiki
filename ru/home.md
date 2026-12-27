@@ -34,6 +34,7 @@ RhoaMate и RhoaBot — помощники для Path of Exile 2. Они сле
 - [Автофласки и автоскиллы в PoE 2](/ru/guides/auto-flask)
 - [Радар (мапхак) для PoE 2](/ru/guides/radar)
 - [Follow-бот для PoE 2](/ru/guides/follow-bot)
+- [Фарм-бот для PoE 2](/ru/guides/farm-bot)
 
 ## Разделы
 
