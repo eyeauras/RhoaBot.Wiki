@@ -74,10 +74,6 @@ Check that you are not in town and that the game menu is closed. The radar also 
 
 The layout is drawn in a large radius around the character. To see the entire area, set **Map draw radius** to 0 on the **General** tab.
 
-### Does the radar show every quest target?
-
-Almost. For a few targets in acts 5 and 6 the exact place is not known yet.
-
 ### Does the radar walk for me?
 
 No. It only draws on the map, you do the walking. The one that walks through areas by itself is [RhoaBot Farm](https://rhoa.bot/en/product/rhoabot-farm).

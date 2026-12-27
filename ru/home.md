@@ -35,6 +35,8 @@ RhoaMate и RhoaBot — помощники для Path of Exile 2. Они сле
 - [Радар (мапхак) для PoE 2](/ru/guides/radar)
 - [Follow-бот для PoE 2](/ru/guides/follow-bot)
 - [Фарм-бот для PoE 2](/ru/guides/farm-bot)
+- [Несколько окон PoE 2 на одном ПК](/ru/guides/multiple-windows)
+- [Smoother для PoE 2: убрать туман, тени и эффекты](/ru/guides/smoother)
 
 ## Разделы
 
