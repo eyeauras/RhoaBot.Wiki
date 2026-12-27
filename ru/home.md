@@ -29,6 +29,12 @@ RhoaMate и RhoaBot — помощники для Path of Exile 2. Они сле
 3. [Настройте радар](/ru/rhoamate/radar).
 4. Для спутников и фарма — [лицензии и вход](/ru/getting-started/licenses).
 
+## Статьи
+
+- [Автофласки и автоскиллы в PoE 2](/ru/guides/auto-flask)
+- [Радар (мапхак) для PoE 2](/ru/guides/radar)
+- [Follow-бот для PoE 2](/ru/guides/follow-bot)
+
 ## Разделы
 
 | Раздел | Что там |

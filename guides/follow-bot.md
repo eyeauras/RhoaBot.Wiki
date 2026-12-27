@@ -1,16 +1,16 @@
 ---
-title: Follow bot for Path of Exile 2
-description: "How to make a second character in Path of Exile 2 follow you, fight and pick up loot by itself. What you need, what is free and what the game's rules say"
+title: Follow bot for Path of Exile 2 (PoE 2)
+description: "How to make a second character in PoE 2 follow you, fight and pick up loot by itself. What you need, what is free and what the game's rules say"
 published: true
 date: 2026-12-27T00:00:00.000Z
-tags: rhoabot, follow, follow bot, multibox, path of exile 2, ai-translated
+tags: rhoabot, follow, follow bot, multibox, path of exile 2, poe 2, ai-translated
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
 
-# Follow bot for Path of Exile 2
+# Follow bot for Path of Exile 2 (PoE 2)
 
-A follow bot leads your second character after the first one. You play your main hero, and the companion walks behind, fights, picks up loot and follows you into other areas.
+A follow bot leads your second PoE 2 character after the first one. You play your main hero, and the companion walks behind, fights, picks up loot and follows you into other areas.
 
 This page shows how to set up such a companion with [RhoaBot Follow](https://rhoa.bot/en/product/rhoabot-follow). In the campaign acts it works for free.
 

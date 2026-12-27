@@ -78,5 +78,6 @@ The companion picks up loot by [Pickit](/farm/pickit) rules. When the backpack i
 
 ## What next
 
+- [Follow bot for PoE 2](/guides/follow-bot) — what you need and how to set up a companion from scratch.
 - [Reflexes](/rhoamate/reflexes) — attack and flask rules for the companion.
 - [Zone farming](/farm/zones) — RhoaBot Farm.

@@ -55,5 +55,6 @@ If a marker misses its target, click Report in the app and name the area.
 
 ## What next
 
+- [Radar (maphack) for PoE 2](/guides/radar) — what you see on the map and how to keep only what you need.
 - [Reflexes](/rhoamate/reflexes) — flasks, skills and dodge by rule.
 - [Changelogs](/changelogs)

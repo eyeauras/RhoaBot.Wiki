@@ -1,18 +1,18 @@
 ---
-title: Auto flask and auto skills in Path of Exile 2
-description: "How to make flasks and skills press themselves in Path of Exile 2: life and mana thresholds, attacks, dodge roll. And what the game's rules say about it"
+title: Auto flask and auto skills in Path of Exile 2 (PoE 2)
+description: "How to make flasks and skills press themselves in PoE 2: life and mana thresholds, attacks, dodge roll. And what the game's rules say about it"
 published: true
 date: 2026-12-27T00:00:00.000Z
-tags: rhoamate, reflexes, auto flask, auto skills, path of exile 2, ai-translated
+tags: rhoamate, reflexes, auto flask, auto skills, path of exile 2, poe 2, ai-translated
 editor: markdown
 dateCreated: 2026-12-27T00:00:00.000Z
 ---
 
-# Auto flask and auto skills in Path of Exile 2
+# Auto flask and auto skills in Path of Exile 2 (PoE 2)
 
 An auto flask is a rule: "life is below 60%, drink the flask". A program watches your character and presses the key while you play as usual. Auto skills work the same way: the attack is pressed for you when there is a target nearby and the skill is ready.
 
-The game itself has no such setting. This page shows how to do it with [RhoaMate](https://rhoa.bot/en/product/rhoamate), which is free and has no trial period.
+PoE 2 itself has no such setting. This page shows how to do it with [RhoaMate](https://rhoa.bot/en/product/rhoamate), which is free and has no trial period.
 
 > **This is against the game's rules.** The developers of Path of Exile 2 allow only macros that you start yourself, with one action per key press. Programs that interact with the game are forbidden, and an account can be terminated for using them. See their [third-party policy](https://www.pathofexile.com/developer/docs). Decide for yourself whether you want to take that risk with your account.
 {.is-warning}
