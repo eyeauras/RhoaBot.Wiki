@@ -61,10 +61,24 @@ In **Forbidden modifiers**, add modifiers with **Add a modifier** — search by 
 | Completion rule | When to leave a map. **After the game counts the map**: once the game counts the map, the bot leaves as soon as any enabled condition below holds. If none is enabled, it leaves at once. |
 | Map explored | Leave when this share of the map's reachable floor is explored. |
 | Monsters left | Leave when this many monsters or fewer remain. |
+| Boss of the map | When to go to the boss of the map. **On the way** by default. |
 
 Whether or not the game counts it, a map is done once it is explored to 90% with no monster within reach, and the next map is opened. Maps use only these values: the completion conditions on the Farm page apply to zones.
 
-**After a death** sets what to do after dying on a map: **Return while portals are left**, **Abandon the map and open the next one**, or stop.
+### When to go to the boss
+
+| Boss of the map | What the bot does |
+| --- | --- |
+| Boss first | Goes to the boss at once. When the boss is dead and its loot has dropped, the bot leaves, even if the game has not counted the map. |
+| On the way | Goes to the boss once it has seen the arena, or when the other conditions hold. The map is done when they hold and the boss is dead. |
+| Boss last | Goes to the boss when the other conditions hold, then leaves. |
+| Leave the boss alone | Does not go to the boss. The game counts most maps only after their boss is dead. |
+
+The bot goes to a boss only when **Pursue targets** is on in the combat settings. After the fight it waits for the loot to drop.
+
+### If the character dies
+
+The bot returns to the map through an open portal. When no portals are left, it opens the next map.
 
 ## Not available yet
 
@@ -75,9 +89,9 @@ These settings are already in the profile but do nothing in this version. The sa
 - **Tablets** — the bot does not take or place tablets.
 - **Atlas nodes**: **Nodes with a boss**, **Corrupted Nexus** and **Preference** — the bot does not read node contents yet. **Never choose** works: enter the area's technical id as the game names it (for example MapPrecursorTower); it must match exactly.
 - **Collect Ritual rewards**.
-- **Wait for boss loot**.
 
 ## What next
 
+- [Farm bot for PoE 2](/guides/farm-bot) — a short setup from scratch.
 - [Pickit — what to pick up and where it goes](/farm/pickit)
 - [Zone farming](/farm/zones)

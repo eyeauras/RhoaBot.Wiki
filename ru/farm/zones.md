@@ -56,5 +56,6 @@ dateCreated: 2026-12-10T00:00:00.000Z
 
 ## Что дальше
 
+- [Фарм-бот для PoE 2](/ru/guides/farm-bot) — короткая настройка с нуля.
 - [Фарм карт](/ru/farm/maps)
 - [Pickit — правила подбора](/ru/farm/pickit)
