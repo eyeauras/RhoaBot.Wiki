@@ -92,6 +92,7 @@ Over the game, RhoaMate shows Reflexes rule status and cooldowns above the skill
 ## What next
 
 - [Auto flask and auto skills](/guides/auto-flask) — a short setup from scratch.
+- [Reflexes with a gamepad](/guides/gamepad) — the driver and the controller to choose in the game.
 - [Radar](/rhoamate/radar) — area layout and routes, also free.
 - [A companion that follows the leader](/follow/follow) — RhoaBot Follow.
 - [FAQ](/faq)
