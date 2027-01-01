@@ -21,6 +21,26 @@ RhoaMate and RhoaBot share one changelog feed and one build counter. Every note 
 - No meta-commentary: do not write which channel published a build, that a build is the first of its kind, that nothing changed, or where else changes are described.
 - Name only RhoaMate and RhoaBot. Do not name other products: other bots or game tools, AI assistants and their vendors, third-party drivers or input hardware brands. Describe the capability instead ("AI assistant", "input driver"). Game platforms (Steam, Kakao Games, Epic Games Store) are fine.
 
+### Areas and marks
+
+Since 0.2.685 a longer note groups its entries by what the reader uses, below the product heading, and marks each one:
+
+```markdown
+✨ new · 🔧 improved · 🐞 fixed
+
+## RhoaBot
+
+### Mapping
+
+* ✨ ...
+* 🐞 ...
+```
+
+- Areas in this order: Mapping, Mechanics, Follow, Farm (or "Follow and Farm" for what they share), Reflexes, Other, Known issues. Leave empty ones out. Russian: Маппинг, Механики, Follow, Farm, Рефлексы, Остальное, Известные проблемы.
+- Within an area: new, then improved, then fixed. The marks replace `**[Component]**`. Older notes stay as they are.
+- "Known issues" has only what players of this build can meet, without marks.
+- Changes of the licence rules are left out while licences are not sold.
+
 ## RhoaSwarm
 
 RhoaSwarm has its own build counter (0.1.N) and its own notes: `ru/changelogs/rhoaswarm/<N>.md` and `changelogs/rhoaswarm/<N>.md`, for example `1.md` with the title `0.1.1`. The rules above and below apply with these differences:
@@ -104,3 +124,4 @@ Builds after 0.2.151 were added on 2026-12-12 from the public feeds https://file
 | 0.2.670 | 20261228T171543+0000 | [92590f752d03aa2ccabd6d07803e1f28d6df0d8b](https://github.com/iXab3r/RhoaMate/commit/92590f752d03aa2ccabd6d07803e1f28d6df0d8b) | [RhoaMate — Vivarium 3665](https://viv.eyeauras.net/build/3665) |
 | 0.2.681 | 20261230T143205+0000 | [3b401daaa3e39aa82a82dcfee2fecc9ee8f2e818](https://github.com/iXab3r/RhoaMate/commit/3b401daaa3e39aa82a82dcfee2fecc9ee8f2e818) | [RhoaMate — Vivarium 3842](https://viv.eyeauras.net/build/3842), from `release/2026-12-30` |
 | 0.2.682 | 20261230T143231+0000 | [c1f9025d1b493039d058a0298d22500fa9e60ea7](https://github.com/iXab3r/RhoaMate/commit/c1f9025d1b493039d058a0298d22500fa9e60ea7) | [RhoaBot — Vivarium 3841](https://viv.eyeauras.net/build/3841), from `release/2026-12-30` |
+| 0.2.685 | 20270101T175745+0000 | [b2598005751556318ff0ca3e48ac690abc00b18f](https://github.com/iXab3r/RhoaMate/commit/b2598005751556318ff0ca3e48ac690abc00b18f) | [RhoaBot — Vivarium 4213](https://viv.eyeauras.net/build/4213), from `release/2027-01-01` |
